@@ -31,6 +31,7 @@ It inspects a local repository at any path, queries live AWS infrastructure with
 - [Browser CDP Inspection](#browser-cdp-inspection)
 - [Model Providers](#model-providers)
 - [Repository Structure](#repository-structure)
+- [Community & Security](#community--security)
 - [License](#license)
 
 ---
@@ -479,6 +480,18 @@ lambda-agent/
 
 ---
 
+## Community & Security
+
+- [Contributing](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security Policy](SECURITY.md)
+- [Support](SUPPORT.md)
+
+Please keep AWS identifiers, browser URLs, credentials, private source, and
+customer data out of public issues and pull requests.
+
+---
+
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the [MIT License](LICENSE).

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/dhawalshankar/daroga/security/advisories/new
+    about: Report security concerns privately; do not post them publicly.
+  - name: Support and usage questions
+    url: https://github.com/dhawalshankar/daroga/issues
+    about: Use the question form for support requests.
